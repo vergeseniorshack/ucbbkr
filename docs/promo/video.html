@@ -1,0 +1,259 @@
+<!-- 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>Vernier promo video</title>
+<link rel="stylesheet" href="brand.css">
+<style>
+  body {width: 1920px; height: 1080px; position: relative; overflow: hidden}
+  .scene {position: absolute; inset: 0; opacity: 0}
+  .center {position: absolute; left: 0; right: 0; text-align: center}
+  #mark {position: absolute; left: 50%; top: 250px; width: 560px; height: 300px; margin-left: -280px}
+  #word {top: 600px; font: 700 150px/1 var(--display); color: var(--text)}
+  #word span {display: inline-block}
+  #subline {top: 790px; font: 500 22px var(--mono); letter-spacing: .4em; color: var(--muted)}
+  .hook {font: 600 70px/1.3 var(--sans); color: var(--text)}
+  .ask {font: 500 30px var(--mono); letter-spacing: .3em; color: var(--amber)}
+  .q {font: 600 60px/1.2 var(--sans); color: var(--text)}
+  .q b {margin-right: 26px; font: 600 34px var(--mono); color: var(--amber); vertical-align: 8px}
+
+  .screen {position: absolute; left: 610px; top: 140px; width: 1232px; height: 770px; overflow: visible}
+  .screen .view {position: absolute; inset: 0; overflow: hidden; background: var(--panel)}
+  .screen img {position: absolute; left: 0; top: 0; width: 1600px; height: 1000px; transform-origin: 0 0}
+  .hl {position: absolute; border: 3px solid var(--amber); box-shadow: 0 0 0 9999px #00000055, 0 0 30px #f0a43a66; opacity: 0}
+  .hl span {position: absolute; left: -3px; bottom: calc(100% + 8px); padding: 6px 12px; background: var(--amber); color: #1c1306;
+    font: 600 24px var(--sans); white-space: nowrap}
+  .hl.below span {bottom: auto; top: calc(100% + 8px)}
+  .side {position: absolute; left: 92px; top: 196px; width: 470px}
+  .side .chip {font: 600 20px var(--mono); letter-spacing: .26em; color: var(--amber)}
+  .side h2 {margin-top: 18px; font: 600 104px/1 var(--sans); color: var(--text)}
+  .side .q2 {margin-top: 22px; font: 600 38px/1.3 var(--sans); color: var(--amber-2)}
+  .side ul {margin-top: 40px; list-style: none}
+  .side li {position: relative; margin-top: 18px; padding-left: 26px; font: 400 27px/1.45 var(--sans); color: var(--text-2)}
+  .side li::before {content: ''; position: absolute; left: 0; top: 16px; width: 10px; height: 10px; background: var(--amber)}
+  .count {position: absolute; left: 92px; top: 790px; padding: 18px 24px 18px 34px; border: 1px solid #5a4320; background: #120f0aee; opacity: 0}
+  .count::before {content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 9px; background: repeating-linear-gradient(-45deg, var(--amber) 0 5px, #1a1306 5px 10px)}
+  .count b {font: 700 46px/1 var(--display); color: var(--amber-2); letter-spacing: .03em}
+  .count span {display: block; margin-top: 8px; font: 500 22px var(--sans); color: #e6c896}
+
+  #chrome {position: absolute; inset: 0; opacity: 0}
+  #chrome .brand {position: absolute; left: 92px; top: 62px; display: flex; align-items: center; gap: 14px; font: 700 34px var(--display); letter-spacing: .2em; color: var(--text)}
+  #chrome .brand img {width: 44px; height: 44px}
+  #chrome .open {position: absolute; right: 78px; top: 70px}
+  #chapters {position: absolute; left: 610px; right: 78px; top: 960px; display: flex; border-top: 1px solid var(--line-2)}
+  #chapters div {flex: 1; padding-top: 16px; font: 500 22px var(--sans); color: var(--dim); position: relative}
+  #chapters div b {margin-right: 10px; font: 600 17px var(--mono)}
+  #chapters div i {position: absolute; left: 0; top: -2px; height: 3px; width: 0; background: var(--amber)}
+  #chapters div.on {color: var(--text)}
+  #chapters div.on b {color: var(--amber)}
+
+  .outro-word {top: 330px; font: 700 120px/1 var(--display); letter-spacing: .2em; color: var(--text)}
+  .line {font: 500 34px/1.5 var(--sans); color: var(--text-2)}
+  .repo {font: 500 40px var(--mono); color: var(--amber-2)}
+  .motto {font: 500 26px var(--sans); color: var(--muted); letter-spacing: .1em}
+  #veil {position: absolute; inset: 0; background: #000; opacity: 0}
+</style></head>
+<body>
+<div class="marble" id="ground"></div>
+
+<!-- 1. Intro: the caliper reads, the name appears -->
+<div class="scene" id="s-intro">
+  <svg id="mark" viewBox="0 0 34 18"></svg>
+  <div class="center" id="word"></div>
+  <div class="center" id="subline">RESEARCH CALIPER · 开源本地量化研究台</div>
+</div>
+
+<!-- 2. Hook -->
+<div class="scene" id="s-hook">
+  <div class="center hook" id="h1" style="top:300px">每条回测曲线，看上去都能赚钱。</div>
+  <div class="center ask" id="h2" style="top:470px">VERNIER 先问三件事</div>
+  <div class="center q" id="q1" style="top:560px"><b>01</b>历史上，赚不赚钱？</div>
+  <div class="center q" id="q2" style="top:660px"><b>02</b>分数，能不能排序？</div>
+  <div class="center q" id="q3" style="top:760px"><b>03</b>开户之后，还灵不灵？</div>
+</div>
+
+<!-- Shared chrome for the product scenes -->
+<div id="chrome">
+  <div class="brand"><img src="../../public/favicon.svg" alt="">VERNIER</div>
+  <span class="tag open">OPEN SOURCE</span>
+  <div id="chapters">
+    <div data-k="observe"><i></i><b>01</b>观测</div>
+    <div data-k="select"><i></i><b>02</b>选股</div>
+    <div data-k="backtest"><i></i><b>03</b>回测</div>
+    <div data-k="ranking"><i></i><b>04</b>排序</div>
+    <div data-k="forward"><i></i><b>05</b>前瞻</div>
+  </div>
+</div>
+
+<div id="product"></div>
+
+<!-- 8. Outro -->
+<div class="scene" id="s-outro">
+  <svg id="mark2" viewBox="0 0 34 18" style="position:absolute;left:50%;top:150px;width:300px;height:160px;margin-left:-150px"></svg>
+  <div class="center outro-word">VERNIER</div>
+  <div class="center line" id="o1" style="top:520px">本地运行 · 研究记录存在你自己的电脑</div>
+  <div class="center line" id="o2" style="top:580px">不接实盘券商 · 不自动下单 · 不承诺收益</div>
+  <div class="center repo" id="o3" style="top:700px">github.com/Songjiechen-Nigel/vernier</div>
+  <div class="center motto" id="o4" style="top:800px">先为不可胜 —— 先控风险，再等机会</div>
+</div>
+<div id="veil"></div>
+
+<script src="shots/marks.js"></script>
+<script>
+const FPS = 30, DURATION = 57.6;
+const $ = id => document.getElementById(id);
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const ease = p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+const out = p => 1 - Math.pow(1 - p, 3);
+const prog = (t, a, b, f = ease) => f(clamp((t - a) / (b - a)));
+// Opacity of something shown from a to b with fades at both ends.
+const life = (t, a, b, fi = .5, fo = .5) => Math.min(prog(t, a, a + fi, x => x), 1 - prog(t, b - fo, b, x => x));
+
+// The vernier mark: main scale above, sliding scale (9/10 spacing) below; tick 3 lines up.
+function buildMark(svg) {
+  const ns = 'http://www.w3.org/2000/svg';
+  const line = (x1, y1, x2, y2, cls) => {const l = document.createElementNS(ns, 'line');
+    Object.entries({x1, y1, x2, y2}).forEach(([k, v]) => l.setAttribute(k, v)); l.setAttribute('class', cls); svg.appendChild(l); return l;};
+  svg.innerHTML = `<style>line{stroke-width:.35;stroke-linecap:square} .rail{stroke:#6a767d} .tick{stroke:#9aa5ab} .hit{stroke:#9aa5ab} .read{stroke:#f0a43a;stroke-width:.22}</style>`;
+  const rails = [line(2, 7.5, 32, 7.5, 'rail'), line(2, 10.5, 32, 10.5, 'rail')];
+  const main = Array.from({length: 11}, (_, m) => line(5 + 2.4 * m, 7 - (m % 5 === 0 ? 5 : 3), 5 + 2.4 * m, 7, m === 3 ? 'hit' : 'tick'));
+  const g = document.createElementNS(ns, 'g'); svg.appendChild(g);
+  const slide = Array.from({length: 11}, (_, n) => {const l = line(5.72 + 2.16 * n, 11, 5.72 + 2.16 * n, 11 + (n % 10 === 0 ? 4.2 : 2.6), n === 3 ? 'hit' : 'tick'); g.appendChild(l); return l;});
+  const read = line(12.2, 0.5, 12.2, 17.5, 'read');
+  return {rails, main, g, slide, read};
+}
+const mark = buildMark($('mark')), mark2 = buildMark($('mark2'));
+$('word').innerHTML = [...'VERNIER'].map(c => `<span>${c}</span>`).join('');
+
+function drawMark(m, t, start) {
+  m.rails.forEach(r => r.style.opacity = prog(t, start, start + .5));
+  m.main.forEach((l, i) => l.style.opacity = prog(t, start + .1 + i * .06, start + .35 + i * .06));
+  const s = prog(t, start + .6, start + 2.0, out);
+  m.g.setAttribute('transform', `translate(${(1 - s) * -9} 0)`);
+  m.slide.forEach(l => l.style.opacity = prog(t, start + .5, start + .9));
+  const hit = prog(t, start + 1.9, start + 2.2);
+  [m.main[3], m.slide[3]].forEach(l => l.style.stroke = hit > .5 ? '#f0a43a' : '#9aa5ab');
+  m.read.style.opacity = hit * .8;
+}
+
+// Product scenes: a screenshot seen through a moving camera, with highlights.
+// The soundtrack runs at 100 BPM (2.4 s a bar) and is cut in 9.6 s into the track, so its beat enters at 9.6 s
+// and its quiet break starts around 53 s. Every scene change falls on a bar line: CUTS[i] to CUTS[i + 1].
+// Times inside a scene (camera keys, highlights, the count box) are seconds after the scene starts.
+const CUTS = [9.6, 16.8, 24.0, 31.2, 38.4, 45.6, 52.8];
+const W = 1232, H = 770;  // screen size; camera rects use the same 1.6 aspect (page pixels of a 1600-wide shot)
+const SCENES = [
+  {id: 'observe', shot: 'footprint', chip: '01 OBSERVE', title: '观测', q: '行情看得清',
+    items: ['真实 K 线，只用已完成的收盘', '成交足迹、80% 区间带', '机会雷达扫美股、ETF 与 Crypto'],
+    cam: [[0, [0, 0, 1600]], [1.4, [0, 0, 1600]], [4.6, [300, 300, 1050]]],
+    hl: [{at: 3.8, r: [1035, 752, 145, 200], label: '成交量分布 · POC 与价值区'}]},
+  {id: 'select', shot: 'selection', h: 1500, chip: '02 SELECT', title: '选股', q: '哪些公司，值得盯？',
+    items: ['60 只固定池，财报取自 SEC', '估值、质量、成长、强弱按行业分位', '收盘确认才入场，给出止损参考'],
+    cam: [[0, [0, 0, 1600]], [1.1, [0, 0, 1600]], [2.3, [560, 240, 1040]], [4.0, [560, 240, 1040]], [5.2, [250, 600, 1350]]],
+    hl: [{at: 2.6, until: 4.1, r: [706, 310, 849, 92], label: '大盘偏弱，先不进场', below: true},
+         {at: 5.4, r: [277, 663, 1278, 90], label: '四项分数，按同行业比较', below: true}]},
+  {id: 'backtest', shot: 'inspection', chip: '03 BACKTEST', title: '回测', q: '历史上，赚不赚钱？',
+    items: ['70/30 开发期与留出期', '默认扣手续费和滑点', '逐项体检：样本、成本、时序'],
+    cam: [[0, [0, 0, 1600]], [1.0, [0, 0, 1600]], [3.2, [540, 80, 1060]]],
+    hl: [{at: 3.8, r: [600, 160, 168, 68], label: '不及格，就盖章', below: true}]},
+  {id: 'backtest', shot: 'portfolio', chip: '03 BACKTEST', title: '组合回测', q: '一笔钱轮动，值不值？',
+    items: ['与买入持有并排比较', '资金在场比例、成本、换手', '结论先写成句子'],
+    cam: [[0, [640, 120, 960]], [1.4, [640, 120, 960]], [3.4, [690, 330, 880]]],
+    hl: [{at: 3.8, r: [718, 462, 860, 34], label: '坏消息也写在最前面', below: true}]},
+  {id: 'ranking', shot: 'factors', chip: '04 RANKING', title: '排序', q: '分数，能不能排序？',
+    items: ['每天算 Rank IC、五组收益和换手', '显著门槛随尝试次数提高', '留出期锁定，开发期通过才打开'],
+    cam: [[0, [140, 120, 1000]], [2.0, [160, 260, 860]], [3.7, [160, 260, 860]], [5.2, [700, 420, 900]]],
+    hl: [{at: 1.4, until: 3.9, r: [268, 412, 505, 38], label: '试得越多，门槛越高', below: true},
+         {at: 5.4, r: [1196, 572, 380, 420], label: '开发期未通过'}],
+    count: {at: 4.9, big: '34 次尝试 · 0 次通过', small: '美股长历史样本，门槛 t ≥ 3.18'}},
+  {id: 'forward', shot: 'paper', chip: '05 FORWARD', title: '前瞻', q: '开户之后，还灵不灵？',
+    items: ['收盘出信号，次日开盘成交', '开盘前冻结计划', '候选与基线配对，逐日核验'],
+    cam: [[0, [0, 0, 1600]], [1.0, [0, 0, 1600]], [2.8, [250, 170, 1340]], [3.6, [250, 170, 1340]], [4.9, [975, 330, 620]]],
+    hl: [{at: 5.2, r: [1104, 529, 458, 28], label: '两侧一样，就直说'}]},
+];
+// Each scene fades in 0.2 s before its bar line and out by the next one; make its times absolute.
+SCENES.forEach((s, i) => {
+  s.a = CUTS[i] - .2; s.b = CUTS[i + 1];
+  s.cam = s.cam.map(([r, rect]) => [s.a + r, rect]);
+  s.hl.forEach(h => {h.at += s.a; if (h.until) h.until += s.a;});
+  if (s.count) s.count.at += s.a;
+});
+const END = CUTS[CUTS.length - 1];
+
+const product = $('product');
+for (const s of SCENES) {
+  const el = document.createElement('div');
+  el.className = 'scene';
+  el.innerHTML = `<div class="side"><div class="chip">${s.chip}</div><h2>${s.title}</h2><div class="q2">${s.q}</div>
+      <ul>${s.items.map(x => `<li>${x}</li>`).join('')}</ul></div>
+    <div class="screen frame"><div class="view"><img src="shots/${s.shot}.jpg" style="height:${s.h ?? 1000}px">
+      ${s.hl.map(h => `<div class="hl${h.below ? ' below' : ''}"><span>${h.label}</span></div>`).join('')}</div></div>
+    ${s.count ? `<div class="count"><b>${s.count.big}</b><span>${s.count.small}</span></div>` : ''}`;
+  product.appendChild(el);
+  s.el = el; s.img = el.querySelector('img'); s.hls = [...el.querySelectorAll('.hl')];
+  s.lis = [...el.querySelectorAll('li')]; s.countEl = el.querySelector('.count');
+}
+
+function camera(keys, t) {
+  let i = 0;
+  while (i < keys.length - 1 && t > keys[i + 1][0]) i++;
+  if (i === keys.length - 1 || t <= keys[0][0]) return (t <= keys[0][0] ? keys[0] : keys[i])[1];
+  const [t0, r0] = keys[i], [t1, r1] = keys[i + 1];
+  const p = ease(clamp((t - t0) / (t1 - t0)));
+  return r0.map((v, k) => v + (r1[k] - v) * p);
+}
+
+function render(t) {
+  $('ground').style.transform = `scale(${1.04 + .04 * t / DURATION})`;
+
+  // Intro
+  $('s-intro').style.opacity = 1 - prog(t, 4.3, 4.9, x => x);
+  drawMark(mark, t, .2);
+  [...$('word').children].forEach((c, i) => {const p = prog(t, 2.0 + i * .07, 2.6 + i * .07, out);
+    c.style.opacity = p; c.style.transform = `translateY(${(1 - p) * 30}px)`; c.style.margin = `0 ${0.1 * 150 * (1 + (1 - p) * 1.4)}px`;});
+  $('subline').style.opacity = prog(t, 2.9, 3.6);
+
+  // Hook
+  $('s-hook').style.opacity = life(t, 4.8, 9.8, .5, .6);
+  const h1 = prog(t, 5.0, 5.7, out), dim = prog(t, 6.6, 7.2);
+  $('h1').style.opacity = h1 * (1 - .55 * dim);
+  $('h1').style.transform = `translateY(${(1 - h1) * 24 - dim * 60}px) scale(${1 - .18 * dim})`;
+  $('h2').style.opacity = prog(t, 6.9, 7.4);
+  ['q1', 'q2', 'q3'].forEach((id, i) => {const p = prog(t, 7.4 + i * .5, 8.0 + i * .5, out);
+    $(id).style.opacity = p; $(id).style.transform = `translateX(${(1 - p) * -40}px)`;});
+
+  // Product chrome and chapter bar
+  $('chrome').style.opacity = life(t, 9.4, END, .6, .6);
+  const current = SCENES.find(s => t >= s.a && t < s.b) ?? (t < CUTS[0] ? SCENES[0] : SCENES[SCENES.length - 1]);
+  for (const d of document.querySelectorAll('#chapters div')) {
+    const own = SCENES.filter(s => s.id === d.dataset.k);
+    const a = own[0].a, b = own[own.length - 1].b;
+    d.classList.toggle('on', d.dataset.k === current.id);
+    d.querySelector('i').style.width = (100 * clamp((t - a) / (b - a))) + '%';
+  }
+
+  for (const s of SCENES) {
+    const o = life(t, s.a, s.b, .5, .5);
+    s.el.style.opacity = o;
+    if (o <= 0) continue;
+    const [x, y, w] = camera(s.cam, t), k = W / w;
+    s.img.style.transform = `translate(${-x * k}px, ${-y * k}px) scale(${k})`;
+    s.lis.forEach((li, i) => {const p = prog(t, s.a + .5 + i * .3, s.a + 1.1 + i * .3, out);
+      li.style.opacity = p; li.style.transform = `translateX(${(1 - p) * -24}px)`;});
+    s.hl.forEach((h, i) => {
+      const el = s.hls[i], p = prog(t, h.at, h.at + .45, out), gone = h.until ? prog(t, h.until, h.until + .4) : 0;
+      const [mx, my, mw, mh] = h.r, grow = 1 + (1 - p) * .12;
+      const cx = (mx + mw / 2 - x) * k, cy = (my + mh / 2 - y) * k, ww = mw * k * grow, hh = mh * k * grow;
+      Object.assign(el.style, {left: cx - ww / 2 + 'px', top: cy - hh / 2 + 'px', width: ww + 'px', height: hh + 'px', opacity: p * (1 - gone)});
+    });
+    if (s.countEl) {const p = prog(t, s.count.at, s.count.at + .5, out);
+      s.countEl.style.opacity = p; s.countEl.style.transform = `translateY(${(1 - p) * 20}px)`;}
+  }
+
+  // Outro
+  $('s-outro').style.opacity = prog(t, END - .2, END + .5, x => x);
+  drawMark(mark2, t, END - .2);
+  ['o1', 'o2', 'o3', 'o4'].forEach((id, i) => $(id).style.opacity = prog(t, END + 1.0 + i * .55, END + 1.6 + i * .55));
+  $('veil').style.opacity = prog(t, DURATION - .6, DURATION, x => x);
+}
+render(0);
+</script>
+</body></html>
